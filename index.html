@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Auren Ng engineering portfolio: embedded electronics, PCB design, robotics, sensing systems, and hardware integration."
+    >
+    <title>Auren Ng | Embedded Electronics Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="#top">Auren Ng</a>
+        <div class="nav-links">
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Embedded electronics · robotics · sensing systems</p>
+          <h1>Engineering portfolio for hardware, firmware, and real-world systems integration.</h1>
+          <p class="summary">
+            I am an MSc Sensor Systems Engineering student at Imperial College London,
+            focused on STM32 firmware, PCB design, analogue instrumentation, CAN/ROS2
+            robotics, and sensor-driven embedded systems.
+          </p>
+          <div class="actions" aria-label="Portfolio links">
+            <a class="button primary" href="assets/cv/Auren-Ng-CV.pdf">Download CV</a>
+            <a class="button" href="https://github.com/AurenNZH">GitHub</a>
+            <a class="button" href="mailto:auren.ng@gmail.com">Email</a>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="Technical focus">
+          <h2>Current focus</h2>
+          <ul>
+            <li>Embedded C/C++ on microcontrollers</li>
+            <li>PCB design, schematic capture, and bring-up</li>
+            <li>Robotics integration with LiDAR, RGB-D, CAN, and ROS2</li>
+            <li>Analogue signal chains and instrumentation circuits</li>
+          </ul>
+        </aside>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Selected projects</p>
+          <h2>Systems I have designed, built, or integrated</h2>
+        </div>
+
+        <article class="project featured">
+          <div class="project-media">
+            <img
+              src="assets/wheelchair/wheelchair-hardware.png"
+              alt="Powered wheelchair hardware integration and sensor mounting work"
+            >
+          </div>
+          <div class="project-copy">
+            <div class="project-title">
+              <h3>Intelligent Pathfinding for a Powered Wheelchair</h3>
+              <a href="https://github.com/AurenNZH/Wheelchair-AutoNav">View GitHub</a>
+            </div>
+            <p>
+              Shared-control powered wheelchair project combining low-level CAN/RNet
+              control, perception, navigation cost maps, and hardware integration.
+            </p>
+            <ul>
+              <li>Implemented remote operation by intercepting and resending CAN/RNet message packets.</li>
+              <li>Generated navigation cost maps from dual LiDAR point-cloud fusion with orientation tracking.</li>
+              <li>Optimized processing-to-map generation time to under 100 ms.</li>
+              <li>Integrated dual LiDAR, RGB-D camera, router, Jetson Nano, Raspberry Pi CAN controller, and powered wheelchair hardware.</li>
+              <li>Implemented human-centred navigation using body-pose processing under 70 ms and gait prediction.</li>
+            </ul>
+            <div class="tags">
+              <span>ROS2</span><span>CAN</span><span>RNet</span><span>Python</span><span>LiDAR</span><span>RGB-D</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-media grid-media">
+            <img src="assets/lockin/lia-system.png" alt="Lock-in amplifier system overview">
+            <img src="assets/lockin/lia-pcb.jpg" alt="Lock-in amplifier PCB prototype">
+          </div>
+          <div class="project-copy">
+            <div class="project-title">
+              <h3>High-Bandwidth Low-Noise Dual-Phase Lock-In Amplifier</h3>
+              <a href="https://github.com/AurenNZH/Lock-in-Amplifier">View GitHub</a>
+            </div>
+            <p>
+              Analogue instrumentation prototype for low-amplitude signal recovery
+              using amplification, phase-sensitive detection, filtering, and STM32 readout.
+            </p>
+            <ul>
+              <li>Designed signal chain for low-amplitude measurements over a 10 kHz to 100 kHz range.</li>
+              <li>Modelled frequency response, phase distortion, noise, op-amp bandwidth, and stability in LTspice.</li>
+              <li>Integrated analogue I/Q channels with STM32 ADC acquisition, digital filtering, and magnitude/phase calculation.</li>
+            </ul>
+            <div class="tags">
+              <span>LTspice</span><span>STM32</span><span>ADC</span><span>Analogue</span><span>PCB</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-media grid-media">
+            <img src="assets/maglev/maglev-assembly.jpg" alt="Magnetic levitation platform assembly">
+            <img src="assets/maglev/maglev-model.jpg" alt="Magnetic levitation system model and control architecture">
+          </div>
+          <div class="project-copy">
+            <div class="project-title">
+              <h3>Magnetic Levitation Platform with Model-Based Control</h3>
+              <a href="https://github.com/AurenNZH/Maglev-Controller">View GitHub</a>
+            </div>
+            <p>
+              Physical control platform comparing error-based and model-based
+              approaches for stabilising a levitated magnet.
+            </p>
+            <ul>
+              <li>Modelled magnetic field distribution for the selected coil topology in MATLAB.</li>
+              <li>Built Simulink models for PID and LQR controllers to compare convergence rate and operating boundaries.</li>
+              <li>Implemented a discrete-time Arduino controller using Hall-effect sensor feedback and solenoid actuation.</li>
+            </ul>
+            <div class="tags">
+              <span>MATLAB</span><span>Simulink</span><span>PID</span><span>LQR</span><span>Arduino</span><span>Control</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-media grid-media">
+            <img src="assets/ukaea/interface-pcb-3d.jpg" alt="UKAEA interconnect PCB 3D view">
+            <img src="assets/ukaea/interface-pcb-routing.jpg" alt="UKAEA interconnect PCB routing view">
+          </div>
+          <div class="project-copy">
+            <div class="project-title">
+              <h3>UKAEA Interconnect PCB and IGBT Fault Monitoring</h3>
+            </div>
+            <p>
+              Electronics engineering internship project for signal monitoring and
+              protection logic in a nuclear fusion filament heating power delivery system.
+            </p>
+            <ul>
+              <li>Performed schematic capture and PCB layout in Proteus for an interconnect board linking a microcontroller, three IGBT drivers, and a 3-phase power delivery system.</li>
+              <li>Designed digital fault-monitoring logic to return driver fault, over-temperature, and high-voltage overshoot signals under defined trigger conditions.</li>
+              <li>Produced design requirements and hardware specification documentation, and presented design decisions in supervisor reviews.</li>
+            </ul>
+            <div class="tags">
+              <span>Proteus</span><span>PCB layout</span><span>Digital logic</span><span>IGBT</span><span>Power electronics</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section id="experience" class="section split">
+        <div>
+          <p class="eyebrow">Industry experience</p>
+          <h2>Electronics Engineering Intern, UK Atomic Energy Authority</h2>
+        </div>
+        <div>
+          <p>
+            June to September 2024. Worked on interface electronics for fault monitoring
+            and signal relay between microcontroller control hardware, IGBT driver stacks,
+            and 3-phase power delivery hardware.
+          </p>
+          <p>
+            The project involved design requirements, schematic capture, PCB layout,
+            digital protection logic, procurement constraints, and design review communication.
+          </p>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Technical skills</p>
+          <h2>Tools and engineering areas</h2>
+        </div>
+        <div class="skill-grid">
+          <div>
+            <h3>Embedded and software</h3>
+            <p>C, C++, Python, STM32, Arduino, interrupts, state machines, PID control, serial communication.</p>
+          </div>
+          <div>
+            <h3>Hardware and PCB</h3>
+            <p>Schematic capture, PCB layout, Proteus, Altium, EasyEDA, LTspice, op-amps, ADCs, sensors.</p>
+          </div>
+          <div>
+            <h3>Robotics and sensing</h3>
+            <p>ROS2, Linux/Ubuntu, CAN, RNet, LiDAR, RGB-D cameras, Jetson Nano, Raspberry Pi.</p>
+          </div>
+          <div>
+            <h3>Modelling and digital design</h3>
+            <p>MATLAB, Simulink, VHDL, finite state machines, assertion-based verification, Xilinx ISE.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section split">
+        <div>
+          <p class="eyebrow">Education</p>
+          <h2>Imperial College London and University of Manchester</h2>
+        </div>
+        <div>
+          <p>
+            MSc Sensor Systems Engineering, Imperial College London, 2025-2026.
+          </p>
+          <p>
+            BEng Mechatronic Engineering, First Class, University of Manchester,
+            2022-2025. Power Academy scholar under the IET.
+          </p>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <p class="eyebrow">Contact</p>
+        <h2>Looking for early-career embedded, electronics, robotics, or hardware validation roles in the UK.</h2>
+        <div class="actions">
+          <a class="button primary" href="mailto:auren.ng@gmail.com">auren.ng@gmail.com</a>
+          <a class="button" href="https://github.com/AurenNZH">github.com/AurenNZH</a>
+          <a class="button" href="assets/cv/Auren-Ng-CV.pdf">CV PDF</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
