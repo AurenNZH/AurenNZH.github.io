@@ -1,18 +1,15 @@
-# AurenNZH.github.io
+# Engineering Portfolio Repository
 
-Static engineering portfolio for UK embedded electronics, robotics, and hardware roles.
+My personal engineering portfolio for embedded electronics, robotics, and hardware roles. Welcome!
 
 ## Local preview
 
-Open `index.html` directly in a browser, or serve the folder with any static file server.
+Open `index.html` directly in a browser, or visit the site at https://AurenNZH.github.io
 
-## Publish on GitHub Pages
+## Work in Progress
 
-1. Create a public GitHub repository named `AurenNZH.github.io`.
-2. Push this folder to the repository's `main` branch.
-3. GitHub Pages should publish the user site at `https://AurenNZH.github.io`.
-4. If it does not publish automatically, enable Pages from the repository settings using the `main` branch root.
+Hang tight! I'm still working on polishing the appearance of the website.
 
-## Content policy
+## Content Disclaimer
 
-Code stays in the linked GitHub repositories. This portfolio uses concise case studies, selected images, and high-level descriptions suitable for job applications.
+All work displayed on my portfolio are authentic projects that I have worked on.
